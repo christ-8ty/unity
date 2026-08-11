@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EmployeeBank</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" href="logo.png">
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">E</div>
+
+            <div>
+                <h2>EmployeeBank</h2>
+                <p>Your Money. Your Priority.</p>
+            </div>
+        </div>
+
+        <nav class="navigation">
+
+            <a href="#" class="nav-item active">
+                <span class="icon">⌂</span>
+                <span>Home</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span class="icon">▣</span>
+                <span>Rewards</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span class="icon">⇄</span>
+                <span>Cards</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <span class="icon">▤</span>
+                <span>Me</span>
+            </a>
+
+
+            <a href="#" class="nav-item">
+                <span class="icon">◉</span>
+                <span>Loans</span>
+            </a>
+
+
+            <a href="#" class="nav-item">
+                <span class="icon">⚙</span>
+                <span>Settings</span>
+            </a>
+
+        </nav>
+
+        <button class="logout">
+            <span class="icon">↪</span>
+            Logout
+        </button>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+            <div class="avatar">
+                <a href="profile.html">C</a>
+            </div>
+
+            <div class="page-title">
+                <h1> CHRISTOPHER </h1>
+            </div>
+
+            <div class="top-actions">
+
+                <!-- Notification -->
+                <div class="notification">
+                    <a href="notification.html">♧</a>
+                    <span class="badge">3</span>
+                </div>
+
+                <!-- Profile -->
+                <div class="profile">
+
+                    <div class="profile-info">
+                        <strong>Christ</strong>
+                        <span>Employee</span>
+                    </div>
+
+                    <span class="arrow">⌄</span>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- CONTENT -->
+        <section class="content">
+
+            <!-- WELCOME -->
+            <div class="welcome">
+                <p>Your money, your control. Manage everything in one place.</p>
+            </div>
+
+
+            <!-- BALANCE + CARD -->
+            <div class="top-grid">
+
+                <!-- BALANCE -->
+                <div class="balance-card">
+
+                    <div class="balance-header">
+                        <span>Total Balance</span>
+
+                        <button class="add-money">
+                            <a href="addmoney.html">
+                                + Add money
+                            </a>
+                        </button>
+                    </div>
+
+                    <div class="balance-amount">
+                        ₦1,250,000.00
+
+                        <button class="eye--btn" id="balanceEye">
+                            ◉
+                        </button>
+                    </div>
+
+                    <div class="available">
+                        <span class="status-dot"></span>
+                        Available Balance
+                    </div>
+
+                </div>
+
+
+                <!-- BANK CARD -->
+                <div class="bank-card">
+
+                    <div class="card-top">
+
+                        <div class="card-brand">
+                            <div class="card-logo">E</div>
+                            <strong>EmployeeBank</strong>
+                        </div>
+
+                        <span>DEBIT</span>
+
+                    </div>
+
+
+                    <div class="chip"></div>
+
+
+                    <div class="card-number">
+                        <span>••••</span>
+                        <span>4821</span>
+                        <span>2398</span>
+                        <span>5674</span>
+                    </div>
+
+
+                    <div class="card-bottom">
+
+                        <div>
+                            <small>CARD HOLDER</small>
+                            <strong>CHRIST</strong>
+                        </div>
+
+                        <div>
+                            <small>EXPIRES</small>
+                            <strong>06/28</strong>
+                        </div>
+
+                        <div class="mastercard">
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- QUICK ACCESS -->
+            <section class="quick-access">
+                <div class="quick-access-header">
+                    <div>
+                        <h2>Quick Access</h2>
+                        <p>Manage your account with ease</p>
+                    </div>
+                </div>
+
+                <div class="quick-access-grid">
+
+                    <!-- Transfer Money -->
+                    <a href="#" class="quick-card">
+                        <div class="quick-icon transfer-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M7 7H17M17 7L14 4M17 7L14 10" stroke="currentColor" stroke-width="1.8"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M17 17H7M7 17L10 14M7 17L10 20" stroke="currentColor" stroke-width="1.8"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+
+                        <div class="quick-content">
+                            <h3>Transfer Money</h3>
+                            <p>Send money securely</p>
+                        </div>
+
+                        <span class="quick-arrow">›</span>
+                    </a>
+
+
+                    <!-- Loans -->
+                    <a href="#" class="quick-card">
+                        <div class="quick-icon loan-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="6" width="18" height="13" rx="2" stroke="currentColor"
+                                    stroke-width="1.8" />
+                                <path d="M3 10H21" stroke="currentColor" stroke-width="1.8" />
+                                <path d="M8 15H12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                            </svg>
+                        </div>
+
+                        <div class="quick-content">
+                            <h3>Loans</h3>
+                            <p>Apply and manage loans</p>
+                        </div>
+
+                        <span class="quick-arrow">›</span>
+                    </a>
+
+
+                    <!-- Add Money -->
+                    <a href="#" class="quick-card">
+                        <div class="quick-icon add-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                                <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="1.8"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+
+                        <div class="quick-content">
+                            <h3>Add Money</h3>
+                            <p>Fund your account</p>
+                        </div>
+
+                        <span class="quick-arrow">›</span>
+                    </a>
+
+
+                    <!-- Statements -->
+                    <a href="#" class="quick-card">
+                        <div class="quick-icon statement-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M6 3H15L19 7V21H6V3Z" stroke="currentColor" stroke-width="1.8"
+                                    stroke-linejoin="round" />
+                                <path d="M14 3V8H19" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                                <path d="M9 12H16M9 16H16" stroke="currentColor" stroke-width="1.8"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+
+                        <div class="quick-content">
+                            <h3>Statements</h3>
+                            <p>View your account statements</p>
+                        </div>
+
+                        <span class="quick-arrow">›</span>
+                    </a>
+
+                </div>
+            </section>
+
+
+            <!-- LOWER GRID -->
+            <div class="lower-grid">
+
+
+                <!-- TRANSACTIONS -->
+                <section class="transactions section-box">
+
+                    <div class="section-title">
+                        <h2>Recent Transactions</h2>
+                        <a href="notification.html">View All</a>
+                    </div>
+
+
+                    <div class="transaction">
+
+                        <div class="transaction-icon credit-icon">
+                            ↓
+                        </div>
+
+                        <div class="transaction-info">
+                            <strong>Salary Credit</strong>
+                            <span>Aug 10, 2026 · Company Payroll</span>
+                        </div>
+
+                        <strong class="credit">
+                            +₦300,000.00
+                        </strong>
+
+                    </div>
+
+
+                    <div class="transaction">
+
+                        <div class="transaction-icon debit-icon">
+                            ↑
+                        </div>
+
+                        <div class="transaction-info">
+                            <strong>Data Purchase</strong>
+                            <span>Aug 9, 2026 · MTN</span>
+                        </div>
+
+                        <strong class="debit">
+                            -₦5,000.00
+                        </strong>
+
+                    </div>
+
+
+                    <div class="transaction">
+
+                        <div class="transaction-icon debit-icon">
+                            ↑
+                        </div>
+
+                        <div class="transaction-info">
+                            <strong>Transfer to GTBank</strong>
+                            <span>Aug 8, 2026 · External Bank</span>
+                        </div>
+
+                        <strong class="debit">
+                            -₦25,000.00
+                        </strong>
+
+                    </div>
+
+
+                    <div class="transaction">
+
+                        <div class="transaction-icon credit-icon">
+                            ↓
+                        </div>
+
+                        <div class="transaction-info">
+                            <strong>Wage Advance</strong>
+                            <span>Aug 5, 2026 · Company</span>
+                        </div>
+
+                        <strong class="credit">
+                            +₦50,000.00
+                        </strong>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ACCOUNT SUMMARY -->
+                <section class="account-summary section-box">
+
+                    <div class="section-title">
+                        <h2>Account Summary</h2>
+                    </div>
+
+
+                    <div class="summary-item">
+
+                        <div class="summary-icon">
+                            ₦
+                        </div>
+
+                        <div>
+                            <span>Current Balance</span>
+                            <strong>₦1,250,000.00</strong>
+                        </div>
+
+                        <small class="available-label">
+                            Available
+                        </small>
+
+                    </div>
+
+
+                    <div class="summary-item">
+
+                        <div class="summary-icon">
+                            ◉
+                        </div>
+
+                        <div>
+                            <span>Total Savings</span>
+                            <strong>₦500,000.00</strong>
+                        </div>
+
+                        <span class="summary-arrow">›</span>
+
+                    </div>
+
+
+                    <div class="summary-item">
+
+                        <div class="summary-icon">
+                            ₦
+                        </div>
+
+                        <div>
+                            <span>Monthly Salary</span>
+                            <strong>₦300,000.00</strong>
+                        </div>
+
+                        <span class="summary-arrow">›</span>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- FINANCIAL FUTURE -->
+            <section class="future-card">
+
+                <div>
+                    <h2>Build a better<br>financial future</h2>
+
+                    <p>
+                        Access loans, savings and
+                        exclusive employee benefits.
+                    </p>
+
+                    <button>
+                        View Benefits →
+                    </button>
+                </div>
+
+                <div class="future-icon">
+                    ₦
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

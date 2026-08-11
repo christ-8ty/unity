@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>My Profile</title>
+
+    <link
+        rel="stylesheet"
+        href="profile.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<main class="profile-app">
+
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="profile-header">
+
+        <a
+            href="index.html"
+            class="back-button"
+            aria-label="Go back"
+        >
+
+            <svg viewBox="0 0 24 24">
+
+                <path d="M15 18L9 12L15 6"/>
+
+            </svg>
+
+        </a>
+
+
+        <h1>My Profile</h1>
+
+
+    </header>
+
+
+<!-- =========================
+     PROFILE PHOTO
+========================== -->
+
+<div class="profile-photo-container">
+
+    <button
+        type="button"
+        class="profile-photo"
+        id="profilePhotoButton"
+        aria-label="Profile picture options"
+    >
+
+        <!-- Default initial -->
+        <span
+            class="profile-initial"
+            id="profileInitial"
+        >
+            C
+        </span>
+
+
+        <!-- Uploaded image -->
+        <img
+            id="profileImage"
+            class="profile-image"
+            src=""
+            alt="Profile picture"
+        >
+
+    </button>
+
+
+    <!-- CAMERA ICON -->
+
+    <button
+        type="button"
+        class="camera-button"
+        id="cameraButton"
+        aria-label="Change profile picture"
+    >
+
+        <svg viewBox="0 0 24 24">
+
+            <path
+                d="M4 7h3l2-2h6l2 2h3v12H4V7z"
+            />
+
+            <circle
+                cx="12"
+                cy="13"
+                r="3.5"
+            />
+
+        </svg>
+
+    </button>
+
+
+    <!-- HIDDEN FILE INPUT -->
+
+    <input
+        type="file"
+        id="profilePictureInput"
+        accept="image/*"
+        hidden
+    >
+
+</div>
+
+
+<!-- =========================
+     PROFILE PHOTO MENU
+========================== -->
+
+<div
+    class="photo-menu-overlay"
+    id="photoMenuOverlay"
+>
+
+    <div class="photo-menu">
+
+        <div class="photo-menu-handle"></div>
+
+
+        <h3>Profile Picture</h3>
+
+
+        <button
+            type="button"
+            class="photo-menu-item"
+            id="selectPhoto"
+        >
+
+            <span class="menu-icon">
+
+                <svg viewBox="0 0 24 24">
+
+                    <path
+                        d="M4 7h3l2-2h6l2 2h3v12H4V7z"
+                    />
+
+                    <circle
+                        cx="12"
+                        cy="13"
+                        r="3.5"
+                    />
+
+                </svg>
+
+            </span>
+
+            <span>Select from Album</span>
+
+        </button>
+
+
+        <button
+            type="button"
+            class="photo-menu-item delete-photo"
+            id="deletePhoto"
+        >
+
+            <span class="menu-icon">
+
+                <svg viewBox="0 0 24 24">
+
+                    <path d="M4 7h16"/>
+
+                    <path d="M10 11v6"/>
+
+                    <path d="M14 11v6"/>
+
+                    <path
+                        d="M6 7l1 14h10l1-14"
+                    />
+
+                    <path
+                        d="M9 7V4h6v3"
+                    />
+
+                </svg>
+
+            </span>
+
+            <span>Delete Image</span>
+
+        </button>
+
+
+        <button
+            type="button"
+            class="photo-menu-cancel"
+            id="cancelPhoto"
+        >
+            Cancel
+        </button>
+
+    </div>
+
+</div>
+
+        <!-- NAME -->
+
+        <h2 class="profile-name">
+            CHRISTOPHER
+        </h2>
+
+
+
+        <!-- ACCOUNT NUMBER -->
+
+        <div class="profile-row account-row">
+
+            <span class="row-label">
+                Account Number
+            </span>
+
+
+            <div class="account-value">
+
+                <span>
+                    9121886610
+                </span>
+
+
+                <button
+                    type="button"
+                    class="copy-button"
+                    aria-label="Copy account number"
+                >
+
+                    <svg viewBox="0 0 24 24">
+
+                        <rect
+                            x="9"
+                            y="9"
+                            width="11"
+                            height="11"
+                            rx="2"
+                        />
+
+                        <path
+                            d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                        />
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- =========================
+         PERSONAL INFORMATION
+    ========================== -->
+
+    <section class="information-card">
+
+
+        <!-- FULL NAME -->
+
+        <div class="information-row">
+
+            <span class="information-label">
+                Full Name
+            </span>
+
+            <span class="information-value">
+                CHRISTOPHER O MOMOH
+            </span>
+
+        </div>
+
+
+
+        <!-- MOBILE NUMBER -->
+
+        <div class="information-row">
+
+            <span class="information-label">
+                Mobile Number
+            </span>
+
+
+            <div class="value-with-arrow">
+
+                <span class="information-value">
+                    +2349121886610
+                </span>
+
+                <svg viewBox="0 0 24 24">
+
+                    <path d="M9 18l6-6-6-6"/>
+
+                </svg>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- NICKNAME -->
+
+        <div class="information-row">
+
+            <span class="information-label">
+                Nickname
+            </span>
+
+
+            <div class="value-with-arrow">
+
+                <span class="information-value muted-value">
+                    Enter Nickname
+                </span>
+
+                <svg viewBox="0 0 24 24">
+
+                    <path d="M9 18l6-6-6-6"/>
+
+                </svg>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- GENDER -->
+
+        <div class="information-row">
+
+            <span class="information-label">
+                Gender
+            </span>
+
+            <span class="information-value">
+                Male
+            </span>
+
+        </div>
+
+
+
+        <!-- DATE OF BIRTH -->
+
+        <div class="information-row">
+
+            <span class="information-label">
+                Date of Birth
+            </span>
+
+            <span class="information-value">
+                **-**-31
+            </span>
+
+        </div>
+
+
+
+        <!-- EMAIL -->
+
+        <div class="information-row">
+
+            <span class="information-label">
+                Email
+            </span>
+
+
+            <div class="value-with-arrow">
+
+                <span class="information-value">
+                    m*@gmail.com
+                </span>
+
+                <svg viewBox="0 0 24 24">
+
+                    <path d="M9 18l6-6-6-6"/>
+
+                </svg>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ADDRESS -->
+
+        <div class="information-row">
+
+            <span class="information-label">
+                Address
+            </span>
+
+
+            <svg
+                class="row-arrow"
+                viewBox="0 0 24 24"
+            >
+
+                <path d="M9 18l6-6-6-6"/>
+
+            </svg>
+
+        </div>
+
+
+    </section>
+
+
+
+</main>
+
+<script src="profile.js"></script>
+</body>
+
+</html>

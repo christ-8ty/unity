@@ -1,0 +1,628 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+
+    --primary: #5146ff;
+
+    --primary-light: #efedff;
+
+    --background: #f6f7fb;
+
+    --white: #ffffff;
+
+    --text: #10152c;
+
+    --muted: #7d8499;
+
+    --border: #e6e8ef;
+
+    --green: #08a873;
+
+    --green-light: #e5faf2;
+
+    --blue: #397cff;
+
+    --blue-light: #eaf2ff;
+
+    --red: #e94a61;
+
+    --red-light: #fff0f2;
+
+    --orange: #e49a25;
+
+    --orange-light: #fff6e6;
+}
+
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    background: var(--background);
+
+    color: var(--text);
+
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =========================================
+   APP
+========================================= */
+
+.notifications-app {
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding:
+        16px
+        16px
+        35px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.notifications-header {
+
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        42px
+        1fr
+        42px;
+
+    align-items: center;
+
+    margin-bottom: 22px;
+}
+
+
+.notifications-header h1 {
+
+    text-align: center;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    letter-spacing: -0.3px;
+}
+
+
+.header-space {
+
+    width: 42px;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.back-btn {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    text-decoration: none;
+
+    transition: 0.15s;
+}
+
+
+.back-btn:active {
+
+    transform: scale(0.94);
+}
+
+
+.back-btn svg {
+
+    width: 20px;
+
+    height: 20px;
+
+    fill: none;
+
+    stroke: var(--text);
+
+    stroke-width: 1.8;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+}
+
+
+/* =========================================
+   SUMMARY
+========================================= */
+
+.notification-summary {
+
+    width: 100%;
+
+    min-height: 69px;
+
+    padding:
+        14px
+        15px;
+
+    margin-bottom: 26px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    border-radius: 17px;
+
+    box-shadow:
+        0 5px 18px
+        rgba(20, 25, 50, 0.03);
+}
+
+
+.summary-info {
+
+    min-width: 0;
+}
+
+
+.summary-info strong {
+
+    display: block;
+
+    margin-bottom: 4px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+.summary-info span {
+
+    display: block;
+
+    color: var(--muted);
+
+    font-size: 9px;
+}
+
+
+.summary-info b {
+
+    color: var(--primary);
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   UNREAD COUNT
+========================================= */
+
+.unread-count {
+
+    flex-shrink: 0;
+
+    padding:
+        7px
+        10px;
+
+    border-radius: 9px;
+
+    background: var(--primary-light);
+
+    color: var(--primary);
+
+    font-size: 9px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   NOTIFICATION SECTION
+========================================= */
+
+.notification-section {
+
+    width: 100%;
+
+    margin-bottom: 27px;
+}
+
+
+.notification-section > h2 {
+
+    margin-bottom: 10px;
+
+    color: var(--muted);
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================
+   NOTIFICATION LIST
+========================================= */
+
+.notification-list {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+/* =========================================
+   NOTIFICATION
+========================================= */
+
+.notification {
+
+    width: 100%;
+
+    min-height: 78px;
+
+    padding:
+        11px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    background: var(--white);
+
+    border: 1px solid var(--border);
+
+    border-radius: 16px;
+
+    transition: 0.15s;
+}
+
+
+.notification.unread {
+
+    background: #fafaff;
+
+    border-color: #dedcff;
+}
+
+
+.notification:active {
+
+    transform: scale(0.99);
+}
+
+
+/* =========================================
+   NOTIFICATION ICON
+========================================= */
+
+.notification-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 12px;
+}
+
+
+.notification-icon svg {
+
+    width: 19px;
+
+    height: 19px;
+
+    fill: none;
+
+    stroke: currentColor;
+
+    stroke-width: 1.7;
+
+    stroke-linecap: round;
+
+    stroke-linejoin: round;
+}
+
+
+/* =========================================
+   ICON COLORS
+========================================= */
+
+.money-icon {
+
+    background: var(--green-light);
+
+    color: var(--green);
+}
+
+
+.card-icon {
+
+    background: var(--blue-light);
+
+    color: var(--blue);
+}
+
+
+.security-icon {
+
+    background: var(--red-light);
+
+    color: var(--red);
+}
+
+
+.transfer-icon {
+
+    background: var(--primary-light);
+
+    color: var(--primary);
+}
+
+
+.payment-icon {
+
+    background: var(--orange-light);
+
+    color: var(--orange);
+}
+
+
+.welcome-icon {
+
+    background: #f0edff;
+
+    color: var(--primary);
+}
+
+
+/* =========================================
+   NOTIFICATION CONTENT
+========================================= */
+
+.notification-content {
+
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+.notification-top {
+
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 7px;
+
+    margin-bottom: 4px;
+}
+
+
+.notification-top h3 {
+
+    min-width: 0;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    font-size: 11px;
+
+    font-weight: 650;
+}
+
+
+.notification-top span {
+
+    flex-shrink: 0;
+
+    color: var(--muted);
+
+    font-size: 8px;
+}
+
+
+.notification-content p {
+
+    color: var(--muted);
+
+    font-size: 9px;
+
+    line-height: 1.45;
+}
+
+
+/* =========================================
+   VIEW BUTTON
+========================================= */
+
+.view-btn {
+
+    flex-shrink: 0;
+
+    height: 30px;
+
+    padding:
+        0
+        10px;
+
+    border:
+        1px solid
+        #dedcff;
+
+    border-radius: 9px;
+
+    background: var(--primary-light);
+
+    color: var(--primary);
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.15s;
+}
+
+
+.view-btn:active {
+
+    transform: scale(0.93);
+
+    background: #e5e2ff;
+}
+
+
+/* =========================================
+   NO UNREAD DOT
+========================================= */
+
+.unread-dot {
+
+    display: none !important;
+}
+
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 360px) {
+
+    .notifications-app {
+
+        padding-left: 13px;
+
+        padding-right: 13px;
+    }
+
+
+    .notification {
+
+        padding: 9px;
+
+        gap: 8px;
+    }
+
+
+    .notification-icon {
+
+        width: 39px;
+
+        height: 39px;
+    }
+
+
+    .notification-icon svg {
+
+        width: 18px;
+
+        height: 18px;
+    }
+
+
+    .notification-top h3 {
+
+        font-size: 10px;
+    }
+
+
+    .notification-content p {
+
+        font-size: 8px;
+    }
+
+
+    .view-btn {
+
+        height: 28px;
+
+        padding-left: 8px;
+
+        padding-right: 8px;
+
+        font-size: 8px;
+    }
+
+}

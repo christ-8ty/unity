@@ -1,0 +1,380 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f7fa;
+    color: #111827;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 25px 20px 40px;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.back-button {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    color: #111827;
+
+    border-radius: 13px;
+
+    text-decoration: none;
+    font-size: 30px;
+    line-height: 1;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.header h1 {
+    font-size: 23px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   TRANSACTION CARD
+========================= */
+
+.transaction-card {
+    background: #ffffff;
+
+    border-radius: 22px;
+
+    padding: 32px 28px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =========================
+   SUCCESS SECTION
+========================= */
+
+.success-section {
+    text-align: center;
+
+    padding-bottom: 27px;
+
+    border-bottom: 1px solid #e9edf2;
+}
+
+.success-icon {
+    width: 68px;
+    height: 68px;
+
+    margin: 0 auto 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #dff8eb;
+    color: #13a553;
+
+    border-radius: 50%;
+
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.success-section h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.completed {
+    display: inline-block;
+
+    background: #dff8eb;
+    color: #12934a;
+
+    padding: 7px 17px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   AMOUNT
+========================= */
+
+.amount-section {
+    text-align: center;
+
+    padding: 27px 0;
+}
+
+.amount-label {
+    color: #65718a;
+
+    font-size: 15px;
+
+    margin-bottom: 8px;
+}
+
+.amount {
+    color: #111827;
+
+    font-size: 38px;
+    font-weight: 700;
+
+    letter-spacing: -1px;
+}
+
+
+/* =========================
+   TRANSFER BOX
+========================= */
+
+.transfer-box {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+
+    padding: 18px;
+
+    margin-bottom: 28px;
+
+    background: #f2f6ff;
+
+    border-radius: 17px;
+}
+
+.transfer-icon {
+    width: 52px;
+    height: 52px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #dce9ff;
+    color: #1769e0;
+
+    border-radius: 50%;
+
+    font-size: 27px;
+}
+
+.transfer-info h3 {
+    font-size: 17px;
+
+    margin-bottom: 5px;
+}
+
+.transfer-info p {
+    color: #65718a;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   TRANSACTION INFORMATION
+========================= */
+
+.information-title {
+    font-size: 18px;
+
+    margin-bottom: 8px;
+}
+
+.details {
+    width: 100%;
+}
+
+.detail-row {
+    min-height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    border-bottom: 1px solid #e9edf2;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    color: #65718a;
+
+    font-size: 14px;
+}
+
+.detail-value {
+    color: #111827;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    text-align: right;
+
+    max-width: 60%;
+
+    word-break: break-word;
+}
+
+
+/* =========================
+   DOWNLOAD RECEIPT
+========================= */
+
+.download-button {
+    width: 100%;
+    height: 52px;
+
+    margin-top: 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    background: #111827;
+    color: #ffffff;
+
+    border-radius: 13px;
+
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.download-button:hover {
+    background: #1f2937;
+}
+
+.download-icon {
+    font-size: 20px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 18px 15px 30px;
+    }
+
+    .header {
+        margin-bottom: 20px;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .transaction-card {
+        padding: 27px 18px;
+
+        border-radius: 19px;
+    }
+
+    .success-icon {
+        width: 62px;
+        height: 62px;
+
+        font-size: 30px;
+    }
+
+    .success-section h2 {
+        font-size: 19px;
+    }
+
+    .amount {
+        font-size: 31px;
+    }
+
+    .transfer-box {
+        padding: 15px;
+    }
+
+    .transfer-icon {
+        width: 47px;
+        height: 47px;
+
+        font-size: 23px;
+    }
+
+    .transfer-info h3 {
+        font-size: 15px;
+    }
+
+    .transfer-info p {
+        font-size: 12px;
+    }
+
+    .information-title {
+        font-size: 16px;
+    }
+
+    .detail-row {
+        min-height: 50px;
+    }
+
+    .detail-label,
+    .detail-value {
+        font-size: 12px;
+    }
+
+    .detail-value {
+        max-width: 55%;
+    }
+
+    .download-button {
+        height: 49px;
+
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Notifications | Neobank</title>
+
+    <link
+        rel="stylesheet"
+        href="notification.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<main class="notifications-app">
+
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header class="notifications-header">
+
+        <a
+            href="index.html"
+            class="back-btn"
+            aria-label="Back"
+        >
+
+            <svg viewBox="0 0 24 24">
+
+                <path d="m15 18-6-6 6-6"/>
+
+            </svg>
+
+        </a>
+
+
+        <h1>Notifications</h1>
+
+
+        <div class="header-space"></div>
+
+    </header>
+
+
+
+    <!-- =====================================
+         SUMMARY
+    ====================================== -->
+
+    <section class="notification-summary">
+
+        <div class="summary-info">
+
+            <strong>Notifications</strong>
+
+            <span>
+                You have <b>3</b> unread notifications
+            </span>
+
+        </div>
+
+
+        <span class="unread-count">
+            3 unread
+        </span>
+
+    </section>
+
+
+
+    <!-- =====================================
+         TODAY
+    ====================================== -->
+
+    <section class="notification-section">
+
+        <h2>Today</h2>
+
+
+        <div class="notification-list">
+
+
+            <!-- MONEY RECEIVED -->
+
+            <article class="notification unread">
+
+
+                <div class="notification-icon money-icon">
+
+                    <svg viewBox="0 0 24 24">
+
+                        <path d="M12 3v18"/>
+
+                        <path
+                            d="M17 7.5C17 5.6 15 4 12 4s-5 1.2-5 3.5c0 4.5 10 2.5 10 7 0 2.2-2 3.5-5 3.5s-5-1.6-5-3.5"
+                        />
+
+                    </svg>
+
+                </div>
+
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <h3>Money received</h3>
+
+                        <span>2 min</span>
+
+                    </div>
+
+
+                    <p>
+                        ₦50,000.00 has been added to your account.
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="view-btn"
+                >
+                    View
+                </button>
+
+
+            </article>
+
+
+
+            <!-- CARD TRANSACTION -->
+
+            <article class="notification unread">
+
+
+                <div class="notification-icon card-icon">
+
+                    <svg viewBox="0 0 24 24">
+
+                        <rect
+                            x="3"
+                            y="5"
+                            width="18"
+                            height="14"
+                            rx="2"
+                        />
+
+                        <path d="M3 10h18"/>
+
+                    </svg>
+
+                </div>
+
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <h3>Card transaction</h3>
+
+                        <span>1 hr</span>
+
+                    </div>
+
+
+                    <p>
+                        ₦12,500.00 was spent using your debit card.
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="view-btn"
+                >
+                    View
+                </button>
+
+
+            </article>
+
+
+
+            <!-- SECURITY ALERT -->
+
+            <article class="notification unread">
+
+
+                <div class="notification-icon security-icon">
+
+                    <svg viewBox="0 0 24 24">
+
+                        <path
+                            d="M12 3 20 6v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-3z"
+                        />
+
+                        <path d="m9 12 2 2 4-4"/>
+
+                    </svg>
+
+                </div>
+
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <h3>Security alert</h3>
+
+                        <span>3 hrs</span>
+
+                    </div>
+
+
+                    <p>
+                        Your account was accessed from a new device.
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="view-btn"
+                >
+                    View
+                </button>
+
+
+            </article>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         EARLIER
+    ====================================== -->
+
+    <section class="notification-section">
+
+        <h2>Earlier</h2>
+
+
+        <div class="notification-list">
+
+
+            <!-- TRANSFER -->
+
+            <article class="notification">
+
+
+                <div class="notification-icon transfer-icon">
+
+                    <svg viewBox="0 0 24 24">
+
+                        <path d="M7 7h12"/>
+
+                        <path d="m15 3 4 4-4 4"/>
+
+                        <path d="M17 17H5"/>
+
+                        <path d="m9 13-4 4 4 4"/>
+
+                    </svg>
+
+                </div>
+
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <h3>Transfer completed</h3>
+
+                        <span>Yesterday</span>
+
+                    </div>
+
+
+                    <p>
+                        Your transfer of ₦25,000.00 was successful.
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="view-btn"
+                >
+                    View
+                </button>
+
+
+            </article>
+
+
+
+            <!-- PAYMENT -->
+
+            <article class="notification">
+
+
+                <div class="notification-icon payment-icon">
+
+                    <svg viewBox="0 0 24 24">
+
+                        <path d="M12 2v20"/>
+
+                        <path
+                            d="M17 6.5C17 4.5 15 3 12 3S7 4.5 7 7c0 4 10 2.5 10 6.5 0 2.5-2 4-5 4s-5-1.5-5-4"
+                        />
+
+                    </svg>
+
+                </div>
+
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <h3>Payment successful</h3>
+
+                        <span>Yesterday</span>
+
+                    </div>
+
+
+                    <p>
+                        Your payment to Netflix was completed.
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="view-btn"
+                >
+                    View
+                </button>
+
+
+            </article>
+
+
+
+            <!-- PASSWORD -->
+
+            <article class="notification">
+
+
+                <div class="notification-icon security-icon">
+
+                    <svg viewBox="0 0 24 24">
+
+                        <rect
+                            x="5"
+                            y="10"
+                            width="14"
+                            height="10"
+                            rx="2"
+                        />
+
+                        <path
+                            d="M8 10V7a4 4 0 0 1 8 0v3"
+                        />
+
+                    </svg>
+
+                </div>
+
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <h3>Password changed</h3>
+
+                        <span>2 days ago</span>
+
+                    </div>
+
+
+                    <p>
+                        Your account password was successfully changed.
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="view-btn"
+                >
+                    View
+                </button>
+
+
+            </article>
+
+
+
+            <!-- WELCOME -->
+
+            <article class="notification">
+
+
+                <div class="notification-icon welcome-icon">
+
+                    <svg viewBox="0 0 24 24">
+
+                        <path
+                            d="M12 3 14.8 8.5 21 9.4l-4.5 4.3 1 6.1L12 17l-5.5 2.8 1-6.1L3 9.4l6.2-.9L12 3z"
+                        />
+
+                    </svg>
+
+                </div>
+
+
+                <div class="notification-content">
+
+                    <div class="notification-top">
+
+                        <h3>Welcome to Neobank</h3>
+
+                        <span>5 days ago</span>
+
+                    </div>
+
+
+                    <p>
+                        Your account is ready. Start managing your money.
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="view-btn"
+                >
+                    View
+                </button>
+
+
+            </article>
+
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+</body>
+
+</html>
